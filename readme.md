@@ -3,4 +3,4 @@ note: I found some more mature flutter-nix environments
 - https://github.com/PlayXDead/nix-flake-flutter-android-dev-env/
     - from: https://www.reddit.com/r/NixOS/comments/1e7x4kn/flutter_on_nix_for_a_lightweight_android/
 
-but I'm alfraid of premature optimization from tools I don't familiar with, that's why I will keep update this repo according to my usage.
+but I'm afraid of premature optimization from tools I'm not familiar with, that's why I will keep updating this repo based on my own usage.
